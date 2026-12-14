@@ -202,7 +202,7 @@ export default function LandingPage({
           <div className="ri-section-head">
             <span className="ri-overline">SIMPLE PRICING</span>
             <h2 id="ri-pricing-title">Try it free. Add credits when you need more.</h2>
-            <p>No recurring subscription required for the planned credit pack.</p>
+            <p>No recurring subscription. Add credits whenever you need more analyses.</p>
           </div>
           <div className="ri-pricing-grid">
             <article className="ri-price-card">
@@ -233,7 +233,6 @@ export default function LandingPage({
               <button type="button" className="ri-button" onClick={() => goToAccount("login")}>
                 Sign in to view credits
               </button>
-              <p className="ri-price-test-note">Checkout is currently in test mode. Live purchases are not available yet.</p>
             </article>
           </div>
         </section>
