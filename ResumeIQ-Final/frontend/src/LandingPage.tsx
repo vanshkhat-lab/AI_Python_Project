@@ -99,11 +99,12 @@ export default function LandingPage({
           <div className="ri-hero-text">
             <span className="ri-eyebrow"><span className="ri-status-dot" /> Your next application, with more clarity</span>
             <h1 id="ri-hero-title">
-              Make your resume <span>work harder</span> for every job.
+              AI resume checker to make your resume <span>work harder</span> for every job.
             </h1>
             <p className="ri-hero-description">
-              Compare your resume with a job description, see how your experience matches the requirements,
-              and find practical opportunities to improve.
+              Use this AI resume checker to compare your resume with a specific job description.
+              See which skills and experience match, where supporting evidence is missing, and what you
+              can improve before applying.
             </p>
             <div className="ri-hero-actions">
               <button type="button" className="ri-button ri-button-large" onClick={() => goToAccount("signup")}>
@@ -195,6 +196,40 @@ export default function LandingPage({
                 </article>
               ))}
             </div>
+          </div>
+        </section>
+
+        <section id="faq" className="ri-section ri-container" aria-labelledby="ri-faq-title">
+          <div className="ri-section-head">
+            <span className="ri-overline">COMMON QUESTIONS</span>
+            <h2 id="ri-faq-title">AI resume checker — frequently asked questions</h2>
+            <p>Understand what ResumeIQ checks and how to use your results.</p>
+          </div>
+          <div className="ri-feature-grid">
+            <article className="ri-feature-card">
+              <h3>What does an AI resume checker do?</h3>
+              <p>An AI resume checker reviews the information in your resume and helps you understand how it relates to a particular job. ResumeIQ compares your resume with the job description you provide and highlights supported requirements and areas where evidence may be missing.</p>
+            </article>
+            <article className="ri-feature-card">
+              <h3>How do I compare my resume with a job description?</h3>
+              <p>Upload a PDF or DOCX resume, or paste your resume text. Then add the job description for the role you want to pursue. ResumeIQ returns a comparison with match details, skill gaps and suggestions.</p>
+            </article>
+            <article className="ri-feature-card">
+              <h3>Does ResumeIQ provide an official ATS score?</h3>
+              <p>No. ResumeIQ provides an informational resume-to-job comparison, not an official score from an employer's applicant tracking system. Different employers use different screening processes.</p>
+            </article>
+            <article className="ri-feature-card">
+              <h3>Can ResumeIQ identify skills missing from my resume?</h3>
+              <p>ResumeIQ can highlight job requirements that are not clearly supported by the resume content you submit. Review each finding carefully and only add skills or experience that you genuinely have.</p>
+            </article>
+            <article className="ri-feature-card">
+              <h3>Is ResumeIQ free to use?</h3>
+              <p>New accounts start with two free analyses and do not need a card to begin. If you need more, you can purchase five additional analysis credits for a one-time payment of ₹99.</p>
+            </article>
+            <article className="ri-feature-card">
+              <h3>Does ResumeIQ guarantee interviews or a job?</h3>
+              <p>No. ResumeIQ is an informational tool to help you review how your resume relates to a job description. It cannot guarantee an interview, an offer, or a hiring outcome.</p>
+            </article>
           </div>
         </section>
 
