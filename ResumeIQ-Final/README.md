@@ -1,6 +1,6 @@
-# Airesume
+# AIResume
 
-Airesume is a local resume-to-job-description analyzer. It extracts text from
+AIResume is a local resume-to-job-description analyzer. It extracts text from
 PDF and DOCX resumes, detects job requirements, compares them with evidence in
 the resume, explains a deterministic score, and can save reports and generate
 PDF exports. The default React/FastAPI application remains useful without an
