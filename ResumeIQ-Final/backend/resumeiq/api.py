@@ -513,7 +513,7 @@ def download_analysis_report(analysis_id: str, db: Session = Depends(get_db)):
         content=make_pdf_report(record.report),
         media_type="application/pdf",
         headers={
-            "Content-Disposition": f'attachment; filename="resumeiq-{analysis_id}.pdf"'
+            "Content-Disposition": f'attachment; filename="airesume-{analysis_id}.pdf"'
         },
     )
 
