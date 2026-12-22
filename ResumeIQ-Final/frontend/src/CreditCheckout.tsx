@@ -95,7 +95,7 @@ export default function CreditCheckout() {
         order_id: order.order_id,
         amount: order.amount,
         currency: order.currency,
-        name: "ResumeIQ",
+        name: "Airesume",
         description: order.mode === "live" ? "5 resume analysis credits" : "5 resume analysis credits — TEST MODE",
         theme: { color: "#1d7a4f" },
         modal: {
@@ -171,7 +171,7 @@ export default function CreditCheckout() {
       borderRadius: 12,
       background: "#fff",
     }}>
-      <h3 style={{ marginTop: 0 }}>ResumeIQ Credit Pack</h3>
+      <h3 style={{ marginTop: 0 }}>Airesume Credit Pack</h3>
       <p>Get 5 more resume analyses for ₹99 — one-time purchase.</p>
       {configuration?.mode === "test" && (
         <p style={{ color: "#965014", fontWeight: 600 }}>

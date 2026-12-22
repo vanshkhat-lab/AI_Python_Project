@@ -207,7 +207,7 @@ function App() {
           <div className="brand-row">
             <div className="brand-mark">R</div>
             <div>
-              <h1>ResumeIQ</h1>
+              <h1>Airesume</h1>
             </div>
           </div>
           <p>Compare your resume with a job description and understand how well your documented experience, skills, and qualifications align with the role.</p>
@@ -394,7 +394,7 @@ function App() {
             </div>
 
             <details className="collapse-box">
-              <summary>What ResumeIQ extracted</summary>
+              <summary>What Airesume extracted</summary>
               <div className="collapse-body">
                 <div className="extracted-grid">
                   <div>
