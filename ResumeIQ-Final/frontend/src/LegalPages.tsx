@@ -23,7 +23,7 @@ const labels: Record<LegalPageKind, string> = {
   terms: "Terms & Conditions",
   refunds: "Refund & Cancellation Policy",
   contact: "Contact Us",
-  about: "About ResumeIQ",
+  about: "About Airesume",
   delivery: "Digital Delivery Policy",
 };
 
@@ -80,11 +80,11 @@ function PrivacyPolicy() {
   return (
     <>
       <p>
-        This policy explains how ResumeIQ handles information when you use our
+        This policy explains how Airesume handles information when you use our
         resume-analysis service.
       </p>
 
-      <h2>1. Information handled by ResumeIQ</h2>
+      <h2>1. Information handled by Airesume</h2>
       <ul>
         <li><strong>Account details:</strong> email address, authentication identifiers, and related sign-in information managed through Supabase Authentication.</li>
         <li><strong>Resume and job description content:</strong> text or documents that you submit to receive an analysis.</li>
@@ -117,14 +117,14 @@ function PrivacyPolicy() {
 
       <h2>4. Providers and optional AI features</h2>
       <p>
-        ResumeIQ uses Netlify for frontend hosting, Render for its API, Supabase for accounts
+        Airesume uses Netlify for frontend hosting, Render for its API, Supabase for accounts
         and credit records, and Razorpay for checkout and payment processing. If optional
         AI-generated wording suggestions are enabled and explicitly requested, resume excerpts
         and relevant analysis findings may be processed by an external AI provider. Those
         optional features are used only when available and requested through the application.
       </p>
       <p>
-        Razorpay handles payment entry. ResumeIQ records payment references and status rather
+        Razorpay handles payment entry. Airesume records payment references and status rather
         than collecting full card numbers or CVVs through its own forms. Provider infrastructure
         may process information in different locations under its own policies.
       </p>
@@ -147,7 +147,7 @@ function PrivacyPolicy() {
 
       <h2>7. Security and updates</h2>
       <p>
-        ResumeIQ uses authenticated API requests and database access controls for credits and
+        Airesume uses authenticated API requests and database access controls for credits and
         purchases. No online service can promise absolute security. We may update this
         policy as the product, providers, and applicable requirements evolve.
       </p>
@@ -159,12 +159,12 @@ function Terms() {
   return (
     <>
       <p>
-        These Terms describe the rules for using ResumeIQ, including one-time credit packs
+        These Terms describe the rules for using Airesume, including one-time credit packs
         when paid checkout is available.
       </p>
-      <h2>1. What ResumeIQ provides</h2>
+      <h2>1. What Airesume provides</h2>
       <p>
-        ResumeIQ is an online tool that compares user-supplied resume content with job
+        Airesume is an online tool that compares user-supplied resume content with job
         descriptions and provides match indications, skill-gap information and practical
         suggestions. It is not a recruitment agency, job-placement service, interview coaching
         business, or legal or professional career adviser.
@@ -215,7 +215,7 @@ function Terms() {
       </p>
       <h2>8. Legal operator and contact</h2>
       <p>
-        ResumeIQ is operated by Vansh Khatri (Individual). Public business location:
+        Airesume is operated by Vansh Khatri (Individual). Public business location:
         {" "}{BUSINESS_ADDRESS}. Customer support:{" "}
         <a href={`mailto:${SUPPORT_EMAIL}`}>{SUPPORT_EMAIL}</a>.
       </p>
@@ -229,7 +229,7 @@ function RefundPolicy() {
       <h2>1. Credit pack and delivery</h2>
       <p>
         A ₹99 purchase provides five additional resume-analysis credits to the purchaser's
-        ResumeIQ account after successful payment verification. Credits are delivered
+        Airesume account after successful payment verification. Credits are delivered
         digitally; there are no physical goods or shipping charges.
       </p>
 
@@ -262,7 +262,7 @@ function RefundPolicy() {
 
       <h2>5. Cancellation</h2>
       <p>
-        ResumeIQ currently sells one-time credit packs and does not offer recurring
+        Airesume currently sells one-time credit packs and does not offer recurring
         subscriptions, so there is no ongoing subscription to cancel. Requests to
         reverse a completed credit-pack purchase are handled under the refund rules above.
       </p>
@@ -270,7 +270,7 @@ function RefundPolicy() {
       <h2>6. How to request a refund</h2>
       <p>
         Email <a href="mailto:ronicris1234@gmail.com">ronicris1234@gmail.com</a> from your
-        account email address, with the subject "ResumeIQ refund request" and your
+        account email address, with the subject "Airesume refund request" and your
         Razorpay order or payment reference, purchase date and reason for the request.
         Do not share card numbers, CVVs, OTPs or passwords. We will verify eligibility
         and, when approved, initiate the refund to the original payment method.
@@ -297,7 +297,7 @@ function Contact() {
     <>
       <p>
         Need help with your account, missing credits, or a payment issue? Contact the
-        ResumeIQ support team using the details below.
+        Airesume support team using the details below.
       </p>
       <ContactDetails />
       <h2>When contacting support</h2>
@@ -313,7 +313,7 @@ function Contact() {
       </p>
       <h2>Service information</h2>
       <p>
-        ResumeIQ provides resume-to-job matching and recommendations through a web
+        Airesume provides resume-to-job matching and recommendations through a web
         application. The option to purchase credits is available only when checkout
         is enabled in the application.
       </p>
@@ -325,12 +325,12 @@ function About() {
   return (
     <>
       <p>
-        ResumeIQ is a web-based resume analysis tool designed to help job applicants understand
+        Airesume is a web-based resume analysis tool designed to help job applicants understand
         how the evidence in their resume aligns with a particular job description.
       </p>
-      <h2>What ResumeIQ does</h2>
+      <h2>What Airesume does</h2>
       <p>
-        Users upload or paste resume information and provide a job description. ResumeIQ
+        Users upload or paste resume information and provide a job description. Airesume
         compares skills and other requirements, shows evidence-based matching information,
         and suggests areas where the resume could be clearer or more complete.
       </p>
@@ -340,15 +340,15 @@ function About() {
         credits. Each completed analysis consumes one credit. When checkout is enabled,
         a one-time ₹99 purchase provides five additional credits.
       </p>
-      <h2>What ResumeIQ does not promise</h2>
+      <h2>What Airesume does not promise</h2>
       <p>
-        ResumeIQ does not guarantee a job interview, an offer of employment, or an
+        Airesume does not guarantee a job interview, an offer of employment, or an
         official applicant tracking system score. Its analysis is informational and
         should be reviewed by the applicant before using any recommendations.
       </p>
       <h2>Business details</h2>
       <p>
-        ResumeIQ is operated by Vansh Khatri (Individual). Public business location:
+        Airesume is operated by Vansh Khatri (Individual). Public business location:
         {" "}{BUSINESS_ADDRESS}. For support enquiries, see the Contact Us page.
       </p>
       <h2>Support</h2>
@@ -364,13 +364,13 @@ function Delivery() {
   return (
     <>
       <p>
-        ResumeIQ provides a digital service only. No physical products are sold or
+        Airesume provides a digital service only. No physical products are sold or
         shipped, and no courier delivery is required.
       </p>
       <h2>Digital delivery of credits</h2>
       <p>
         After a successful payment has been verified by our backend, the purchased
-        credits are added to the customer's signed-in ResumeIQ account. The
+        credits are added to the customer's signed-in Airesume account. The
         one-time ₹99 credit pack provides five analysis credits.
       </p>
       <h2>When will credits appear?</h2>
@@ -416,7 +416,7 @@ const pageContents: Record<LegalPageKind, () => JSX.Element> = {
 export default function LegalPage({ kind }: { kind: LegalPageKind }) {
   useEffect(() => {
     const previousTitle = document.title;
-    document.title = `${labels[kind]} | ResumeIQ`;
+    document.title = `${labels[kind]} | Airesume`;
     return () => { document.title = previousTitle; };
   }, [kind]);
 
@@ -425,11 +425,11 @@ export default function LegalPage({ kind }: { kind: LegalPageKind }) {
     <div className="ri-legal-site">
       <header className="ri-legal-header">
         <a className="ri-legal-brand" href="/"> <span className="ri-legal-icon">R</span> Resume<span>IQ</span></a>
-        <a className="ri-legal-back" href="/">← Back to ResumeIQ</a>
+        <a className="ri-legal-back" href="/">← Back to Airesume</a>
       </header>
       <main className="ri-legal-main">
         <div className="ri-legal-heading">
-          <span className="ri-legal-kicker">RESUMEIQ · INFORMATION & SUPPORT</span>
+          <span className="ri-legal-kicker">AIRESUME · INFORMATION & SUPPORT</span>
           <h1>{labels[kind]}</h1>
           <p>Last updated: {LAST_REVIEWED}</p>
         </div>
@@ -439,11 +439,11 @@ export default function LegalPage({ kind }: { kind: LegalPageKind }) {
         <aside className="ri-legal-help">
           <h2>Need help?</h2>
           <p>Find business contact details and payment support information.</p>
-          <a href={paths.contact}>Contact ResumeIQ →</a>
+          <a href={paths.contact}>Contact Airesume →</a>
         </aside>
       </main>
       <footer className="ri-legal-footer">
-        <p>© {new Date().getFullYear()} ResumeIQ · Operated by Vansh Khatri</p>
+        <p>© {new Date().getFullYear()} Airesume · Operated by Vansh Khatri</p>
         <LegalLinks className="ri-legal-links" />
       </footer>
     </div>
