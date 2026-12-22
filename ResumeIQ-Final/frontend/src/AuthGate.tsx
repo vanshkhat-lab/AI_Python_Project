@@ -102,7 +102,7 @@ if (session) {
         display: "flex", gap: "16px", flexWrap: "wrap", justifyContent: "space-between",
         alignItems: "center", borderTop: "1px solid #dfe8e2",
       }}>
-        <span style={{ fontSize: 12, color: "#5d726b" }}>© {new Date().getFullYear()} ResumeIQ</span>
+        <span style={{ fontSize: 12, color: "#5d726b" }}>© {new Date().getFullYear()} Airesume</span>
         <LegalLinks className="ri-legal-links" />
       </footer>
     </>
