@@ -80,8 +80,8 @@ export default function LandingPage({
     <div className="ri-page">
       <header className="ri-header">
         <a className="ri-brand" href="#top" aria-label="Airesume home">
-          <span className="ri-brand-icon">R</span>
-          <span>Resume<span className="ri-brand-highlight">IQ</span></span>
+          <span className="ri-brand-icon">A</span>
+          <span>Airesume</span>
         </a>
         <nav className="ri-nav" aria-label="Main navigation">
           <a href="#features">Features</a>
