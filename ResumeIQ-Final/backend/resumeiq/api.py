@@ -74,7 +74,7 @@ async def lifespan(_app: FastAPI) -> AsyncGenerator[None, None]:
 
 
 app = FastAPI(
-    title="ResumeIQ API",
+    title="Airesume API",
     version="1.0.0",
     lifespan=lifespan,
     openapi_url="/api/openapi.json",
@@ -131,7 +131,7 @@ async def http_error_handler(_request: Request, error: StarletteHTTPException):
 
 @app.exception_handler(Exception)
 async def unexpected_error_handler(_request: Request, error: Exception):
-    logger.error("Unhandled ResumeIQ API error (type: %s).", type(error).__name__)
+    logger.error("Unhandled Airesume API error (type: %s).", type(error).__name__)
     return _error_response(500, "internal_error", "The server could not complete the request.")
 
 
