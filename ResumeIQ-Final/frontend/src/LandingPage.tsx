@@ -79,7 +79,7 @@ export default function LandingPage({
   return (
     <div className="ri-page">
       <header className="ri-header">
-        <a className="ri-brand" href="#top" aria-label="ResumeIQ home">
+        <a className="ri-brand" href="#top" aria-label="Airesume home">
           <span className="ri-brand-icon">R</span>
           <span>Resume<span className="ri-brand-highlight">IQ</span></span>
         </a>
@@ -203,32 +203,32 @@ export default function LandingPage({
           <div className="ri-section-head">
             <span className="ri-overline">COMMON QUESTIONS</span>
             <h2 id="ri-faq-title">AI resume checker — frequently asked questions</h2>
-            <p>Understand what ResumeIQ checks and how to use your results.</p>
+            <p>Understand what Airesume checks and how to use your results.</p>
           </div>
           <div className="ri-feature-grid">
             <article className="ri-feature-card">
               <h3>What does an AI resume checker do?</h3>
-              <p>An AI resume checker reviews the information in your resume and helps you understand how it relates to a particular job. ResumeIQ compares your resume with the job description you provide and highlights supported requirements and areas where evidence may be missing.</p>
+              <p>An AI resume checker reviews the information in your resume and helps you understand how it relates to a particular job. Airesume compares your resume with the job description you provide and highlights supported requirements and areas where evidence may be missing.</p>
             </article>
             <article className="ri-feature-card">
               <h3>How do I compare my resume with a job description?</h3>
-              <p>Upload a PDF or DOCX resume, or paste your resume text. Then add the job description for the role you want to pursue. ResumeIQ returns a comparison with match details, skill gaps and suggestions.</p>
+              <p>Upload a PDF or DOCX resume, or paste your resume text. Then add the job description for the role you want to pursue. Airesume returns a comparison with match details, skill gaps and suggestions.</p>
             </article>
             <article className="ri-feature-card">
-              <h3>Does ResumeIQ provide an official ATS score?</h3>
-              <p>No. ResumeIQ provides an informational resume-to-job comparison, not an official score from an employer's applicant tracking system. Different employers use different screening processes.</p>
+              <h3>Does Airesume provide an official ATS score?</h3>
+              <p>No. Airesume provides an informational resume-to-job comparison, not an official score from an employer's applicant tracking system. Different employers use different screening processes.</p>
             </article>
             <article className="ri-feature-card">
-              <h3>Can ResumeIQ identify skills missing from my resume?</h3>
-              <p>ResumeIQ can highlight job requirements that are not clearly supported by the resume content you submit. Review each finding carefully and only add skills or experience that you genuinely have.</p>
+              <h3>Can Airesume identify skills missing from my resume?</h3>
+              <p>Airesume can highlight job requirements that are not clearly supported by the resume content you submit. Review each finding carefully and only add skills or experience that you genuinely have.</p>
             </article>
             <article className="ri-feature-card">
-              <h3>Is ResumeIQ free to use?</h3>
+              <h3>Is Airesume free to use?</h3>
               <p>New accounts start with two free analyses and do not need a card to begin. If you need more, you can purchase five additional analysis credits for a one-time payment of ₹99.</p>
             </article>
             <article className="ri-feature-card">
-              <h3>Does ResumeIQ guarantee interviews or a job?</h3>
-              <p>No. ResumeIQ is an informational tool to help you review how your resume relates to a job description. It cannot guarantee an interview, an offer, or a hiring outcome.</p>
+              <h3>Does Airesume guarantee interviews or a job?</h3>
+              <p>No. Airesume is an informational tool to help you review how your resume relates to a job description. It cannot guarantee an interview, an offer, or a hiring outcome.</p>
             </article>
           </div>
         </section>
@@ -295,7 +295,7 @@ export default function LandingPage({
                 >Log in</button>
               </div>
               <h3 id="ri-auth-title">{mode === "signup" ? "Create your free account" : "Welcome back"}</h3>
-              <p className="ri-auth-subtitle">{mode === "signup" ? "Get 2 analyses to try ResumeIQ." : "Sign in to access your ResumeIQ dashboard."}</p>
+              <p className="ri-auth-subtitle">{mode === "signup" ? "Get 2 analyses to try Airesume." : "Sign in to access your Airesume dashboard."}</p>
               <form onSubmit={onSubmit} className="ri-auth-form">
                 <label htmlFor="ri-email">Email address</label>
                 <input
@@ -323,7 +323,7 @@ export default function LandingPage({
               </form>
               {message && <p role="status" aria-live="polite" className="ri-auth-message">{message}</p>}
               <p className="ri-auth-footnote">
-                {mode === "signup" ? "Already have an account?" : "New to ResumeIQ?"}{" "}
+                {mode === "signup" ? "Already have an account?" : "New to Airesume?"}{" "}
                 <button
                   type="button"
                   className="ri-auth-inline"
@@ -337,7 +337,7 @@ export default function LandingPage({
       <footer className="ri-footer">
         <div className="ri-container ri-footer-inner">
           <a className="ri-brand" href="#top"><span className="ri-brand-icon">R</span><span>Resume<span className="ri-brand-highlight">IQ</span></span></a>
-          <p>© {new Date().getFullYear()} ResumeIQ. Resume insights are informational and do not guarantee hiring outcomes.</p>
+          <p>© {new Date().getFullYear()} Airesume. Resume insights are informational and do not guarantee hiring outcomes.</p>
           <LegalLinks className="ri-footer-policies" />
         </div>
       </footer>
