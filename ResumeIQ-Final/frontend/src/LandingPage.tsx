@@ -336,7 +336,7 @@ export default function LandingPage({
       </main>
       <footer className="ri-footer">
         <div className="ri-container ri-footer-inner">
-          <a className="ri-brand" href="#top"><span className="ri-brand-icon">R</span><span>Resume<span className="ri-brand-highlight">IQ</span></span></a>
+          <a className="ri-brand" href="#top" aria-label="AIResume home"><span className="ri-brand-icon">A</span><span>AIResume</span></a>
           <p>© {new Date().getFullYear()} AIResume. Resume insights are informational and do not guarantee hiring outcomes.</p>
           <LegalLinks className="ri-footer-policies" />
         </div>
